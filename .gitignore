@@ -1,0 +1,23 @@
+data/*
+!data/.gitkeep
+
+# Secrets – never commit
+.env
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# Logs
+logs/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# macOS
+.DS_Store

@@ -1,0 +1,5 @@
+anthropic
+apscheduler>=3.10,<4.0
+requests
+google-generativeai
+pytz
