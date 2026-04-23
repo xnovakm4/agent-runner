@@ -95,8 +95,8 @@ def ensure_folder(mail, folder: str):
 ## První agent: spam_cleaner
 
 **Soubor:** `agents/spam_cleaner.py`  
-**Schedule:** každých 30 minut  
-**Funkce:** přečte nepřečtené emaily z INBOX, klasifikuje je přes LLM, SPAM přesune do definované složky
+**Schedule:** každých 5 minut  
+**Funkce:** přečte nové nepřečtené emaily z INBOX, klasifikuje je přes LLM, SPAM přesune do definované složky
 
 ### Logika
 1. Připojit se přes IMAP

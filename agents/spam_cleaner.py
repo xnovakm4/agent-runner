@@ -204,5 +204,5 @@ def run() -> None:
 
 
 def register(scheduler) -> None:
-    scheduler.add_job(run, "interval", minutes=30, id=AGENT_NAME, next_run_time=datetime.now(pytz.utc))
-    print(f"[{AGENT_NAME}] Registered (interval=30min, first run: immediate)")
+    scheduler.add_job(run, "interval", minutes=5, id=AGENT_NAME, next_run_time=datetime.now(pytz.utc))
+    print(f"[{AGENT_NAME}] Registered (interval=5min, first run: immediate)")
